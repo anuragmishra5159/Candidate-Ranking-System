@@ -35,8 +35,8 @@ data/candidates.jsonl
 data/*.docx
 
 # Runtime output
-output/
-submission.csv
+# output/
+# submission.csv
 
 # Test / coverage
 .coverage

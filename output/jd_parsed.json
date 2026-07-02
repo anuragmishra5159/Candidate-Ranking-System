@@ -1,0 +1,49 @@
+{
+  "role_title": "Senior Backend Engineer (Python)",
+  "seniority_level": "senior",
+  "must_have_skills": [
+    "Python",
+    "Django",
+    "FastAPI",
+    "Flask",
+    "REST API",
+    "PostgreSQL",
+    "MySQL",
+    "SQL",
+    "distributed systems",
+    "microservices",
+    "backend engineering"
+  ],
+  "nice_to_have_skills": [
+    "Kafka",
+    "message queues",
+    "RabbitMQ",
+    "Celery",
+    "AWS",
+    "GCP",
+    "Azure",
+    "cloud",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+    "mentoring",
+    "open source",
+    "GitHub"
+  ],
+  "min_years_experience": 4,
+  "core_responsibilities": [
+    "Design and scale core platform services",
+    "Handle millions of requests per day",
+    "Own REST API design and scaling",
+    "Query optimisation and database management",
+    "Work with distributed systems and microservices"
+  ],
+  "implicit_signals": [
+    "Values demonstrated ownership and growing scope over career",
+    "Cares about community engagement \u2014 GitHub, blogs, talks",
+    "Genuine passion vs resume padding",
+    "Track record of impact, not just title progression",
+    "Engineers who mentor and invest in the team"
+  ],
+  "search_query": "Senior Python backend engineer with 4+ years experience designing and scaling REST APIs handling high traffic. Strong hands-on background in Django or FastAPI, PostgreSQL/MySQL query optimisation, and distributed systems or microservices. Active GitHub presence and community engagement signals genuine engineering passion."
+}

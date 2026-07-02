@@ -1,0 +1,2778 @@
+[
+  {
+    "candidate_id": "CAND_0046701",
+    "name": "Kabir Khanna",
+    "scores": {
+      "skill_match": 0.5603,
+      "experience_relevance": 0.8633,
+      "trajectory_signal": 0.2714,
+      "platform_signal": 0.436,
+      "availability_signal": 0.5625
+    },
+    "composite_score": 0.5955,
+    "matched_skills": [
+      "FastAPI",
+      "REST APIs",
+      "Microservices",
+      "Flask",
+      "Python",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Flipkart with 8.0 yrs experience. Matched skills: FastAPI, REST APIs, Microservices, Flask. GitHub 23/100. Skill=0.56, Exp=0.86, Traj=0.27. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6112,
+    "final_score": 0.5979
+  },
+  {
+    "candidate_id": "CAND_0091498",
+    "name": "Aanya Subramanian",
+    "scores": {
+      "skill_match": 0.385,
+      "experience_relevance": 0.816,
+      "trajectory_signal": 0.4189,
+      "platform_signal": 0.52,
+      "availability_signal": 0.57
+    },
+    "composite_score": 0.5421,
+    "matched_skills": [
+      "Microservices",
+      "PostgreSQL",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Infosys with 9.5 yrs experience. Matched skills: Microservices, PostgreSQL, REST APIs, Rest Api (mined). GitHub 50/100. Skill=0.39, Exp=0.82, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6345,
+    "final_score": 0.556
+  },
+  {
+    "candidate_id": "CAND_0050669",
+    "name": "Ritu Mukherjee",
+    "scores": {
+      "skill_match": 0.4064,
+      "experience_relevance": 0.835,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.5333,
+      "availability_signal": 0.7528
+    },
+    "composite_score": 0.5539,
+    "matched_skills": [
+      "Redis",
+      "SQL",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Flipkart with 6.5 yrs experience. Matched skills: Redis, SQL, Django, Rest Api (mined). GitHub 61/100. Skill=0.41, Exp=0.83, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5359,
+    "final_score": 0.5512
+  },
+  {
+    "candidate_id": "CAND_0082902",
+    "name": "Jay Rao",
+    "scores": {
+      "skill_match": 0.3975,
+      "experience_relevance": 0.8829,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.4933,
+      "availability_signal": 0.4527
+    },
+    "composite_score": 0.5457,
+    "matched_skills": [
+      "Docker",
+      "Microservices",
+      "REST APIs",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Initech with 8.1 yrs experience. Matched skills: Docker, Microservices, REST APIs, Django. GitHub 51/100. Skill=0.40, Exp=0.88, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5784,
+    "final_score": 0.5506
+  },
+  {
+    "candidate_id": "CAND_0056050",
+    "name": "Divya Menon",
+    "scores": {
+      "skill_match": 0.4497,
+      "experience_relevance": 0.7636,
+      "trajectory_signal": 0.4177,
+      "platform_signal": 0.4795,
+      "availability_signal": 0.589
+    },
+    "composite_score": 0.549,
+    "matched_skills": [
+      "Django",
+      "Microservices",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Zomato with 7.1 yrs experience. Matched skills: Django, Microservices, Go, Rest Api (mined). GitHub 36/100. Skill=0.45, Exp=0.76, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5521,
+    "final_score": 0.5495
+  },
+  {
+    "candidate_id": "CAND_0032964",
+    "name": "Naina Agarwal",
+    "scores": {
+      "skill_match": 0.3695,
+      "experience_relevance": 0.8203,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.5981,
+      "availability_signal": 0.6667
+    },
+    "composite_score": 0.5369,
+    "matched_skills": [
+      "SQL",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Flipkart with 6.1 yrs experience. Matched skills: SQL, Django, Rest Api (mined), Rest (mined). GitHub 60/100. Skill=0.37, Exp=0.82, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6167,
+    "final_score": 0.5489
+  },
+  {
+    "candidate_id": "CAND_0025260",
+    "name": "Nikhil Desai",
+    "scores": {
+      "skill_match": 0.3809,
+      "experience_relevance": 0.8807,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.4104,
+      "availability_signal": 0.4175
+    },
+    "composite_score": 0.5284,
+    "matched_skills": [
+      "SQL",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Swiggy with 9.3 yrs experience. Matched skills: SQL, Django, Rest Api (mined), Rest (mined). GitHub 16/100. Skill=0.38, Exp=0.88, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6621,
+    "final_score": 0.5485
+  },
+  {
+    "candidate_id": "CAND_0024387",
+    "name": "Neha Patel",
+    "scores": {
+      "skill_match": 0.4216,
+      "experience_relevance": 0.7636,
+      "trajectory_signal": 0.436,
+      "platform_signal": 0.5507,
+      "availability_signal": 0.438
+    },
+    "composite_score": 0.5401,
+    "matched_skills": [
+      "Flask",
+      "Docker",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Java Developer at Stark Industries with 8.0 yrs experience. Matched skills: Flask, Docker, Go, Rest Api (mined). GitHub 51/100. Skill=0.42, Exp=0.76, Traj=0.44. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5867,
+    "final_score": 0.5471
+  },
+  {
+    "candidate_id": "CAND_0081516",
+    "name": "Aarohi Pandey",
+    "scores": {
+      "skill_match": 0.3853,
+      "experience_relevance": 0.7678,
+      "trajectory_signal": 0.4114,
+      "platform_signal": 0.5871,
+      "availability_signal": 0.603
+    },
+    "composite_score": 0.535,
+    "matched_skills": [
+      "Docker",
+      "REST APIs",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Razorpay with 9.1 yrs experience. Matched skills: Docker, REST APIs, Django, Rest Api (mined). GitHub 58/100. Skill=0.39, Exp=0.77, Traj=0.41. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.608,
+    "final_score": 0.546
+  },
+  {
+    "candidate_id": "CAND_0072925",
+    "name": "Priya Bansal",
+    "scores": {
+      "skill_match": 0.3266,
+      "experience_relevance": 0.791,
+      "trajectory_signal": 0.416,
+      "platform_signal": 0.6635,
+      "availability_signal": 0.7728
+    },
+    "composite_score": 0.5353,
+    "matched_skills": [
+      "Flask",
+      "SQL",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)",
+      "Redis (mined)",
+      "Git (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Mindtree with 6.5 yrs experience. Matched skills: Flask, SQL, Postgres (mined), Distributed Systems (mined). GitHub 60/100. Skill=0.33, Exp=0.79, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6062,
+    "final_score": 0.5459
+  },
+  {
+    "candidate_id": "CAND_0054602",
+    "name": "Vihaan Chatterjee",
+    "scores": {
+      "skill_match": 0.4109,
+      "experience_relevance": 0.7962,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.4284,
+      "availability_signal": 0.632
+    },
+    "composite_score": 0.5276,
+    "matched_skills": [
+      "SQL",
+      "Python",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Infosys with 6.4 yrs experience. Matched skills: SQL, Python, Rest Api (mined), Rest (mined). GitHub 32/100. Skill=0.41, Exp=0.80, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.646,
+    "final_score": 0.5454
+  },
+  {
+    "candidate_id": "CAND_0063190",
+    "name": "Saanvi Goyal",
+    "scores": {
+      "skill_match": 0.3462,
+      "experience_relevance": 0.8908,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.4612,
+      "availability_signal": 0.394
+    },
+    "composite_score": 0.5214,
+    "matched_skills": [
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Mphasis with 9.5 yrs experience. Matched skills: SQL, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 22/100. Skill=0.35, Exp=0.89, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6714,
+    "final_score": 0.5439
+  },
+  {
+    "candidate_id": "CAND_0036452",
+    "name": "Aisha Reddy",
+    "scores": {
+      "skill_match": 0.3193,
+      "experience_relevance": 0.8964,
+      "trajectory_signal": 0.326,
+      "platform_signal": 0.5862,
+      "availability_signal": 0.5558
+    },
+    "composite_score": 0.5319,
+    "matched_skills": [
+      "PostgreSQL",
+      "Flask",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Dunder Mifflin with 8.7 yrs experience. Matched skills: PostgreSQL, Flask, REST APIs, Rest Api (mined). GitHub 42/100. Skill=0.32, Exp=0.90, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6049,
+    "final_score": 0.5429
+  },
+  {
+    "candidate_id": "CAND_0038375",
+    "name": "Kiara Arora",
+    "scores": {
+      "skill_match": 0.3741,
+      "experience_relevance": 0.84,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.4632,
+      "availability_signal": 0.8143
+    },
+    "composite_score": 0.5386,
+    "matched_skills": [
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at CRED with 7.8 yrs experience. Matched skills: SQL, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 27/100. Skill=0.37, Exp=0.84, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5596,
+    "final_score": 0.5417
+  },
+  {
+    "candidate_id": "CAND_0075634",
+    "name": "Tanvi Singh",
+    "scores": {
+      "skill_match": 0.4124,
+      "experience_relevance": 0.7746,
+      "trajectory_signal": 0.4494,
+      "platform_signal": 0.4042,
+      "availability_signal": 0.5608
+    },
+    "composite_score": 0.5332,
+    "matched_skills": [
+      "Microservices",
+      "Django",
+      "REST APIs",
+      "Redis",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Accenture with 8.7 yrs experience. Matched skills: Microservices, Django, REST APIs, Redis. GitHub 21/100. Skill=0.41, Exp=0.77, Traj=0.45. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5853,
+    "final_score": 0.541
+  },
+  {
+    "candidate_id": "CAND_0049321",
+    "name": "Manish Malhotra",
+    "scores": {
+      "skill_match": 0.5007,
+      "experience_relevance": 0.5693,
+      "trajectory_signal": 0.4627,
+      "platform_signal": 0.6722,
+      "availability_signal": 0.372
+    },
+    "composite_score": 0.5263,
+    "matched_skills": [
+      "Python",
+      "PostgreSQL",
+      "Flask",
+      "FastAPI",
+      "REST APIs",
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Java Developer at Zomato with 2.3 yrs experience. Matched skills: Python, PostgreSQL, Flask, FastAPI. GitHub 29/100. Skill=0.50, Exp=0.57, Traj=0.46.",
+    "semantic_score": 0.6234,
+    "final_score": 0.5409
+  },
+  {
+    "candidate_id": "CAND_0028973",
+    "name": "Mira Desai",
+    "scores": {
+      "skill_match": 0.4206,
+      "experience_relevance": 0.7932,
+      "trajectory_signal": 0.4494,
+      "platform_signal": 0.3701,
+      "availability_signal": 0.4908
+    },
+    "composite_score": 0.5352,
+    "matched_skills": [
+      "PostgreSQL",
+      "Django",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Wipro with 8.7 yrs experience. Matched skills: PostgreSQL, Django, FastAPI, Rest Api (mined). GitHub 32/100. Skill=0.42, Exp=0.79, Traj=0.45. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5725,
+    "final_score": 0.5408
+  },
+  {
+    "candidate_id": "CAND_0021675",
+    "name": "Zara Bansal",
+    "scores": {
+      "skill_match": 0.3501,
+      "experience_relevance": 0.8943,
+      "trajectory_signal": 0.3227,
+      "platform_signal": 0.574,
+      "availability_signal": 0.4155
+    },
+    "composite_score": 0.5349,
+    "matched_skills": [
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected",
+      "No explicit must-have skills matched"
+    ],
+    "reasoning": "Cloud Engineer at Tech Mahindra with 8.6 yrs experience. Matched skills: Rest Api (mined), Rest (mined), Postgresql (mined), Postgres (mined). GitHub 54/100. Skill=0.35, Exp=0.89, Traj=0.32. Note: All lateral \u2014 no title progression detected; No explicit must-have skills matched",
+    "semantic_score": 0.5732,
+    "final_score": 0.5406
+  },
+  {
+    "candidate_id": "CAND_0090432",
+    "name": "Zara Gupta",
+    "scores": {
+      "skill_match": 0.3596,
+      "experience_relevance": 0.808,
+      "trajectory_signal": 0.4164,
+      "platform_signal": 0.5368,
+      "availability_signal": 0.331
+    },
+    "composite_score": 0.5189,
+    "matched_skills": [
+      "Django",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Infosys with 9.4 yrs experience. Matched skills: Django, FastAPI, Rest Api (mined), Rest (mined). GitHub 55/100. Skill=0.36, Exp=0.81, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6597,
+    "final_score": 0.54
+  },
+  {
+    "candidate_id": "CAND_0007962",
+    "name": "Rohan Mehta",
+    "scores": {
+      "skill_match": 0.2623,
+      "experience_relevance": 0.6686,
+      "trajectory_signal": 0.8654,
+      "platform_signal": 0.5843,
+      "availability_signal": 0.7883
+    },
+    "composite_score": 0.5332,
+    "matched_skills": [
+      "Docker",
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Data Engineer at Zoho with 6.4 yrs experience. Matched skills: Docker, Python (mined), Fastapi (mined), Postgresql (mined). GitHub 48/100. Skill=0.26, Exp=0.67, Traj=0.87.",
+    "semantic_score": 0.5763,
+    "final_score": 0.5397
+  },
+  {
+    "candidate_id": "CAND_0074395",
+    "name": "Ananya Rao",
+    "scores": {
+      "skill_match": 0.3919,
+      "experience_relevance": 0.8736,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.2253,
+      "availability_signal": 0.664
+    },
+    "composite_score": 0.5245,
+    "matched_skills": [
+      "Microservices",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Infosys with 9.7 yrs experience. Matched skills: Microservices, Go, Rest Api (mined), Rest (mined). no GitHub. Skill=0.39, Exp=0.87, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6215,
+    "final_score": 0.5391
+  },
+  {
+    "candidate_id": "CAND_0094220",
+    "name": "Ira Saxena",
+    "scores": {
+      "skill_match": 0.3008,
+      "experience_relevance": 0.8245,
+      "trajectory_signal": 0.431,
+      "platform_signal": 0.6881,
+      "availability_signal": 0.611
+    },
+    "composite_score": 0.5317,
+    "matched_skills": [
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected",
+      "No explicit must-have skills matched"
+    ],
+    "reasoning": "Cloud Engineer at Swiggy with 7.8 yrs experience. Matched skills: Rest Api (mined), Rest (mined), Postgresql (mined), Postgres (mined). GitHub 58/100. Skill=0.30, Exp=0.82, Traj=0.43. Note: All lateral \u2014 no title progression detected; No explicit must-have skills matched",
+    "semantic_score": 0.5789,
+    "final_score": 0.5388
+  },
+  {
+    "candidate_id": "CAND_0034814",
+    "name": "Yash Naidu",
+    "scores": {
+      "skill_match": 0.2856,
+      "experience_relevance": 0.8693,
+      "trajectory_signal": 0.3244,
+      "platform_signal": 0.665,
+      "availability_signal": 0.606
+    },
+    "composite_score": 0.5205,
+    "matched_skills": [
+      "Docker",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Mindtree with 8.7 yrs experience. Matched skills: Docker, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 64/100. Skill=0.29, Exp=0.87, Traj=0.32. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6386,
+    "final_score": 0.5382
+  },
+  {
+    "candidate_id": "CAND_0092292",
+    "name": "Zara Iyer",
+    "scores": {
+      "skill_match": 0.4357,
+      "experience_relevance": 0.8255,
+      "trajectory_signal": 0.4152,
+      "platform_signal": 0.2847,
+      "availability_signal": 0.393
+    },
+    "composite_score": 0.5323,
+    "matched_skills": [
+      "FastAPI",
+      "Microservices",
+      "Python",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Wayne Enterprises with 9.3 yrs experience. Matched skills: FastAPI, Microservices, Python, Rest Api (mined). no GitHub. Skill=0.44, Exp=0.83, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5708,
+    "final_score": 0.5381
+  },
+  {
+    "candidate_id": "CAND_0061738",
+    "name": "Diya Arora",
+    "scores": {
+      "skill_match": 0.459,
+      "experience_relevance": 0.7269,
+      "trajectory_signal": 0.3027,
+      "platform_signal": 0.6069,
+      "availability_signal": 0.6685
+    },
+    "composite_score": 0.5412,
+    "matched_skills": [
+      "Django",
+      "FastAPI",
+      "Flask",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Stark Industries with 5.1 yrs experience. Matched skills: Django, FastAPI, Flask, Rest Api (mined). GitHub 45/100. Skill=0.46, Exp=0.73, Traj=0.30. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5178,
+    "final_score": 0.5377
+  },
+  {
+    "candidate_id": "CAND_0022728",
+    "name": "Vikram Patel",
+    "scores": {
+      "skill_match": 0.3377,
+      "experience_relevance": 0.8419,
+      "trajectory_signal": 0.406,
+      "platform_signal": 0.6069,
+      "availability_signal": 0.3635
+    },
+    "composite_score": 0.5274,
+    "matched_skills": [
+      "Redis",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at CRED with 8.6 yrs experience. Matched skills: Redis, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 55/100. Skill=0.34, Exp=0.84, Traj=0.41. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5882,
+    "final_score": 0.5365
+  },
+  {
+    "candidate_id": "CAND_0069774",
+    "name": "Reyansh Sharma",
+    "scores": {
+      "skill_match": 0.3609,
+      "experience_relevance": 0.8471,
+      "trajectory_signal": 0.2877,
+      "platform_signal": 0.589,
+      "availability_signal": 0.6095
+    },
+    "composite_score": 0.531,
+    "matched_skills": [
+      "REST APIs",
+      "PostgreSQL",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Java Developer at Globex Inc with 9.1 yrs experience. Matched skills: REST APIs, PostgreSQL, Django, Rest Api (mined). GitHub 43/100. Skill=0.36, Exp=0.85, Traj=0.29. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5666,
+    "final_score": 0.5363
+  },
+  {
+    "candidate_id": "CAND_0074779",
+    "name": "Naina Gupta",
+    "scores": {
+      "skill_match": 0.346,
+      "experience_relevance": 0.6824,
+      "trajectory_signal": 0.8454,
+      "platform_signal": 0.2763,
+      "availability_signal": 0.566
+    },
+    "composite_score": 0.5259,
+    "matched_skills": [
+      "Django",
+      "Python",
+      "Flask",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Software Engineer at TCS with 5.4 yrs experience. Matched skills: Django, Python, Flask, Fastapi (mined). no GitHub. Skill=0.35, Exp=0.68, Traj=0.85.",
+    "semantic_score": 0.5948,
+    "final_score": 0.5362
+  },
+  {
+    "candidate_id": "CAND_0059190",
+    "name": "Aanya Kapoor",
+    "scores": {
+      "skill_match": 0.2427,
+      "experience_relevance": 0.7085,
+      "trajectory_signal": 0.8479,
+      "platform_signal": 0.65,
+      "availability_signal": 0.4812
+    },
+    "composite_score": 0.5259,
+    "matched_skills": [
+      "PostgreSQL",
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)",
+      "Redis (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Software Engineer at Cognizant with 5.5 yrs experience. Matched skills: PostgreSQL, Python (mined), Fastapi (mined), Postgres (mined). GitHub 52/100. Skill=0.24, Exp=0.71, Traj=0.85.",
+    "semantic_score": 0.5905,
+    "final_score": 0.5356
+  },
+  {
+    "candidate_id": "CAND_0018129",
+    "name": "Naina Ghosh",
+    "scores": {
+      "skill_match": 0.4231,
+      "experience_relevance": 0.8585,
+      "trajectory_signal": 0.4144,
+      "platform_signal": 0.149,
+      "availability_signal": 0.4045
+    },
+    "composite_score": 0.5241,
+    "matched_skills": [
+      "Docker",
+      "REST APIs",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Wipro with 9.1 yrs experience. Matched skills: Docker, REST APIs, Go, Rest Api (mined). no GitHub. Skill=0.42, Exp=0.86, Traj=0.41. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5968,
+    "final_score": 0.535
+  },
+  {
+    "candidate_id": "CAND_0085634",
+    "name": "Divya Reddy",
+    "scores": {
+      "skill_match": 0.4218,
+      "experience_relevance": 0.7631,
+      "trajectory_signal": 0.2744,
+      "platform_signal": 0.6061,
+      "availability_signal": 0.579
+    },
+    "composite_score": 0.5284,
+    "matched_skills": [
+      "Python",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Swiggy with 6.2 yrs experience. Matched skills: Python, Django, Rest Api (mined), Rest (mined). GitHub 47/100. Skill=0.42, Exp=0.76, Traj=0.27. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5721,
+    "final_score": 0.535
+  },
+  {
+    "candidate_id": "CAND_0024989",
+    "name": "Arjun Hegde",
+    "scores": {
+      "skill_match": 0.3539,
+      "experience_relevance": 0.8516,
+      "trajectory_signal": 0.456,
+      "platform_signal": 0.4015,
+      "availability_signal": 0.399
+    },
+    "composite_score": 0.5255,
+    "matched_skills": [
+      "Docker",
+      "Flask",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Initech with 9.0 yrs experience. Matched skills: Docker, Flask, Rest Api (mined), Rest (mined). GitHub 45/100. Skill=0.35, Exp=0.85, Traj=0.46. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5863,
+    "final_score": 0.5346
+  },
+  {
+    "candidate_id": "CAND_0086456",
+    "name": "Shaurya Mishra",
+    "scores": {
+      "skill_match": 0.4269,
+      "experience_relevance": 0.8134,
+      "trajectory_signal": 0.3797,
+      "platform_signal": 0.4721,
+      "availability_signal": 0.3975
+    },
+    "composite_score": 0.5388,
+    "matched_skills": [
+      "Docker",
+      "Redis",
+      "Microservices",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Java Developer at Zomato with 8.6 yrs experience. Matched skills: Docker, Redis, Microservices, REST APIs. GitHub 45/100. Skill=0.43, Exp=0.81, Traj=0.38. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5018,
+    "final_score": 0.5333
+  },
+  {
+    "candidate_id": "CAND_0063597",
+    "name": "Anil Saxena",
+    "scores": {
+      "skill_match": 0.4345,
+      "experience_relevance": 0.7783,
+      "trajectory_signal": 0.3694,
+      "platform_signal": 0.3753,
+      "availability_signal": 0.5595
+    },
+    "composite_score": 0.5282,
+    "matched_skills": [
+      "Django",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Java Developer at Capgemini with 8.8 yrs experience. Matched skills: Django, FastAPI, Rest Api (mined), Rest (mined). GitHub 17/100. Skill=0.43, Exp=0.78, Traj=0.37. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5609,
+    "final_score": 0.5331
+  },
+  {
+    "candidate_id": "CAND_0018539",
+    "name": "Advaith Trivedi",
+    "scores": {
+      "skill_match": 0.342,
+      "experience_relevance": 0.8698,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.6252,
+      "availability_signal": 0.4332
+    },
+    "composite_score": 0.5318,
+    "matched_skills": [
+      "Microservices",
+      "Redis",
+      "Flask",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Pied Piper with 7.6 yrs experience. Matched skills: Microservices, Redis, Flask, Rest Api (mined). GitHub 52/100. Skill=0.34, Exp=0.87, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5355,
+    "final_score": 0.5324
+  },
+  {
+    "candidate_id": "CAND_0000600",
+    "name": "Shreya Singh",
+    "scores": {
+      "skill_match": 0.4386,
+      "experience_relevance": 0.713,
+      "trajectory_signal": 0.5077,
+      "platform_signal": 0.2179,
+      "availability_signal": 0.5945
+    },
+    "composite_score": 0.517,
+    "matched_skills": [
+      "FastAPI",
+      "PostgreSQL",
+      "Django",
+      "Python",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Software Engineer at Hooli with 3.6 yrs experience. Matched skills: FastAPI, PostgreSQL, Django, Python. GitHub 12/100. Skill=0.44, Exp=0.71, Traj=0.51.",
+    "semantic_score": 0.6171,
+    "final_score": 0.532
+  },
+  {
+    "candidate_id": "CAND_0083956",
+    "name": "Pranav Iyengar",
+    "scores": {
+      "skill_match": 0.354,
+      "experience_relevance": 0.8853,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.4684,
+      "availability_signal": 0.338
+    },
+    "composite_score": 0.5208,
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Acme Corp with 8.2 yrs experience. Matched skills: Python, SQL, Rest Api (mined), Rest (mined). GitHub 19/100. Skill=0.35, Exp=0.89, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5952,
+    "final_score": 0.532
+  },
+  {
+    "candidate_id": "CAND_0033623",
+    "name": "Ira Naidu",
+    "scores": {
+      "skill_match": 0.3234,
+      "experience_relevance": 0.7987,
+      "trajectory_signal": 0.4277,
+      "platform_signal": 0.569,
+      "availability_signal": 0.6415
+    },
+    "composite_score": 0.5221,
+    "matched_skills": [
+      "REST APIs",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Stark Industries with 7.6 yrs experience. Matched skills: REST APIs, Go, Rest Api (mined), Rest (mined). GitHub 57/100. Skill=0.32, Exp=0.80, Traj=0.43. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5847,
+    "final_score": 0.5315
+  },
+  {
+    "candidate_id": "CAND_0064564",
+    "name": "Saanvi Patel",
+    "scores": {
+      "skill_match": 0.4194,
+      "experience_relevance": 0.7805,
+      "trajectory_signal": 0.2323,
+      "platform_signal": 0.6571,
+      "availability_signal": 0.651
+    },
+    "composite_score": 0.535,
+    "matched_skills": [
+      "Redis",
+      "Go",
+      "Django",
+      "Python",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at HCL with 8.3 yrs experience. Matched skills: Redis, Go, Django, Python. GitHub 61/100. Skill=0.42, Exp=0.78, Traj=0.23. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5115,
+    "final_score": 0.5315
+  },
+  {
+    "candidate_id": "CAND_0094872",
+    "name": "Rajesh Pandey",
+    "scores": {
+      "skill_match": 0.3546,
+      "experience_relevance": 0.8036,
+      "trajectory_signal": 0.3535,
+      "platform_signal": 0.5781,
+      "availability_signal": 0.564
+    },
+    "composite_score": 0.522,
+    "matched_skills": [
+      "SQL",
+      "Flask",
+      "PostgreSQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Accenture with 7.9 yrs experience. Matched skills: SQL, Flask, PostgreSQL, Rest Api (mined). GitHub 40/100. Skill=0.35, Exp=0.80, Traj=0.35. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5832,
+    "final_score": 0.5312
+  },
+  {
+    "candidate_id": "CAND_0094369",
+    "name": "Nikhil Gupta",
+    "scores": {
+      "skill_match": 0.4365,
+      "experience_relevance": 0.7488,
+      "trajectory_signal": 0.4127,
+      "platform_signal": 0.2677,
+      "availability_signal": 0.6928
+    },
+    "composite_score": 0.5226,
+    "matched_skills": [
+      "Go",
+      "Docker",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at HCL with 6.8 yrs experience. Matched skills: Go, Docker, REST APIs, Rest Api (mined). no GitHub. Skill=0.44, Exp=0.75, Traj=0.41. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5776,
+    "final_score": 0.5308
+  },
+  {
+    "candidate_id": "CAND_0008392",
+    "name": "Saanvi Verma",
+    "scores": {
+      "skill_match": 0.2856,
+      "experience_relevance": 0.6168,
+      "trajectory_signal": 0.8079,
+      "platform_signal": 0.7369,
+      "availability_signal": 0.4542
+    },
+    "composite_score": 0.5169,
+    "matched_skills": [
+      "Python",
+      "REST APIs",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Software Engineer at PolicyBazaar with 4.2 yrs experience. Matched skills: Python, REST APIs, Fastapi (mined), Postgresql (mined). GitHub 66/100. Skill=0.29, Exp=0.62, Traj=0.81.",
+    "semantic_score": 0.6083,
+    "final_score": 0.5306
+  },
+  {
+    "candidate_id": "CAND_0054537",
+    "name": "Vivaan Agarwal",
+    "scores": {
+      "skill_match": 0.2964,
+      "experience_relevance": 0.8059,
+      "trajectory_signal": 0.4494,
+      "platform_signal": 0.6315,
+      "availability_signal": 0.7193
+    },
+    "composite_score": 0.5269,
+    "matched_skills": [
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected",
+      "No explicit must-have skills matched"
+    ],
+    "reasoning": "Full Stack Developer at Tech Mahindra with 8.7 yrs experience. Matched skills: Rest Api (mined), Rest (mined), Postgresql (mined), Postgres (mined). GitHub 60/100. Skill=0.30, Exp=0.81, Traj=0.45. Note: All lateral \u2014 no title progression detected; No explicit must-have skills matched",
+    "semantic_score": 0.5515,
+    "final_score": 0.5306
+  },
+  {
+    "candidate_id": "CAND_0024122",
+    "name": "Suresh Mishra",
+    "scores": {
+      "skill_match": 0.4427,
+      "experience_relevance": 0.7557,
+      "trajectory_signal": 0.2598,
+      "platform_signal": 0.6421,
+      "availability_signal": 0.3115
+    },
+    "composite_score": 0.5225,
+    "matched_skills": [
+      "REST APIs",
+      "Django",
+      "Microservices",
+      "FastAPI",
+      "SQL",
+      "Flask",
+      "Rest Api (mined)",
+      "Rest (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Tech Mahindra with 10.0 yrs experience. Matched skills: REST APIs, Django, Microservices, FastAPI. GitHub 55/100. Skill=0.44, Exp=0.76, Traj=0.26. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5752,
+    "final_score": 0.5304
+  },
+  {
+    "candidate_id": "CAND_0043305",
+    "name": "Pooja Ghosh",
+    "scores": {
+      "skill_match": 0.2938,
+      "experience_relevance": 0.7784,
+      "trajectory_signal": 0.6587,
+      "platform_signal": 0.5123,
+      "availability_signal": 0.352
+    },
+    "composite_score": 0.5187,
+    "matched_skills": [
+      "Go",
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Data Engineer at Dream11 with 7.6 yrs experience. Matched skills: Go, Python (mined), Fastapi (mined), Postgresql (mined). GitHub 51/100. Skill=0.29, Exp=0.78, Traj=0.66.",
+    "semantic_score": 0.5962,
+    "final_score": 0.5303
+  },
+  {
+    "candidate_id": "CAND_0054665",
+    "name": "Sunil Iyengar",
+    "scores": {
+      "skill_match": 0.3334,
+      "experience_relevance": 0.8013,
+      "trajectory_signal": 0.4027,
+      "platform_signal": 0.5457,
+      "availability_signal": 0.561
+    },
+    "composite_score": 0.5168,
+    "matched_skills": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Flipkart with 8.5 yrs experience. Matched skills: Django, FastAPI, Redis, SQL. GitHub 58/100. Skill=0.33, Exp=0.80, Traj=0.40. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6034,
+    "final_score": 0.5298
+  },
+  {
+    "candidate_id": "CAND_0000859",
+    "name": "Priya Krishnan",
+    "scores": {
+      "skill_match": 0.1976,
+      "experience_relevance": 0.6674,
+      "trajectory_signal": 0.8604,
+      "platform_signal": 0.7494,
+      "availability_signal": 0.5825
+    },
+    "composite_score": 0.5124,
+    "matched_skills": [
+      "Docker",
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)"
+    ],
+    "flags": [
+      "Low skill match for backend Python role"
+    ],
+    "reasoning": "Senior Software Engineer at Vedantu with 5.9 yrs experience. Matched skills: Docker, Python (mined), Fastapi (mined), Postgresql (mined). GitHub 74/100. Skill=0.20, Exp=0.67, Traj=0.86. Note: Low skill match for backend Python role",
+    "semantic_score": 0.6264,
+    "final_score": 0.5295
+  },
+  {
+    "candidate_id": "CAND_0098107",
+    "name": "Zara Rao",
+    "scores": {
+      "skill_match": 0.37,
+      "experience_relevance": 0.8715,
+      "trajectory_signal": 0.2989,
+      "platform_signal": 0.4892,
+      "availability_signal": 0.358
+    },
+    "composite_score": 0.5211,
+    "matched_skills": [
+      "Django",
+      "Go",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)",
+      "Redis (mined)",
+      "Git (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at TCS with 9.9 yrs experience. Matched skills: Django, Go, Postgres (mined), Distributed Systems (mined). GitHub 32/100. Skill=0.37, Exp=0.87, Traj=0.30. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5761,
+    "final_score": 0.5293
+  },
+  {
+    "candidate_id": "CAND_0015781",
+    "name": "Rahul Naidu",
+    "scores": {
+      "skill_match": 0.3722,
+      "experience_relevance": 0.785,
+      "trajectory_signal": 0.4039,
+      "platform_signal": 0.5221,
+      "availability_signal": 0.3945
+    },
+    "composite_score": 0.5169,
+    "matched_skills": [
+      "Redis",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Initech with 8.5 yrs experience. Matched skills: Redis, Django, Rest Api (mined), Rest (mined). GitHub 45/100. Skill=0.37, Exp=0.79, Traj=0.40. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5943,
+    "final_score": 0.5285
+  },
+  {
+    "candidate_id": "CAND_0069093",
+    "name": "Tanvi Chopra",
+    "scores": {
+      "skill_match": 0.3474,
+      "experience_relevance": 0.8557,
+      "trajectory_signal": 0.4031,
+      "platform_signal": 0.247,
+      "availability_signal": 0.577
+    },
+    "composite_score": 0.5097,
+    "matched_skills": [
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Tech Mahindra with 9.8 yrs experience. Matched skills: FastAPI, Rest Api (mined), Rest (mined), Postgresql (mined). no GitHub. Skill=0.35, Exp=0.86, Traj=0.40. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6347,
+    "final_score": 0.5285
+  },
+  {
+    "candidate_id": "CAND_0009688",
+    "name": "Aarav Naidu",
+    "scores": {
+      "skill_match": 0.3695,
+      "experience_relevance": 0.6876,
+      "trajectory_signal": 0.5777,
+      "platform_signal": 0.4997,
+      "availability_signal": 0.5635
+    },
+    "composite_score": 0.5189,
+    "matched_skills": [
+      "PostgreSQL",
+      "Microservices",
+      "Python",
+      "Go",
+      "Fastapi (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Data Engineer at TCS with 6.4 yrs experience. Matched skills: PostgreSQL, Microservices, Python, Go. GitHub 8/100. Skill=0.37, Exp=0.69, Traj=0.58.",
+    "semantic_score": 0.5817,
+    "final_score": 0.5283
+  },
+  {
+    "candidate_id": "CAND_0027938",
+    "name": "Aditya Pillai",
+    "scores": {
+      "skill_match": 0.3611,
+      "experience_relevance": 0.8232,
+      "trajectory_signal": 0.371,
+      "platform_signal": 0.3227,
+      "availability_signal": 0.6395
+    },
+    "composite_score": 0.5113,
+    "matched_skills": [
+      "Microservices",
+      "Go",
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at TCS with 6.9 yrs experience. Matched skills: Microservices, Go, SQL, Rest Api (mined). GitHub 22/100. Skill=0.36, Exp=0.82, Traj=0.37. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6247,
+    "final_score": 0.5283
+  },
+  {
+    "candidate_id": "CAND_0005772",
+    "name": "Priya Reddy",
+    "scores": {
+      "skill_match": 0.2062,
+      "experience_relevance": 0.7386,
+      "trajectory_signal": 0.8654,
+      "platform_signal": 0.5784,
+      "availability_signal": 0.4015
+    },
+    "composite_score": 0.5118,
+    "matched_skills": [
+      "PostgreSQL",
+      "FastAPI",
+      "Python (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)",
+      "Redis (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Software Engineer at Mindtree with 6.9 yrs experience. Matched skills: PostgreSQL, FastAPI, Python (mined), Postgres (mined). GitHub 63/100. Skill=0.21, Exp=0.74, Traj=0.87.",
+    "semantic_score": 0.6195,
+    "final_score": 0.528
+  },
+  {
+    "candidate_id": "CAND_0089076",
+    "name": "Aryan Shah",
+    "scores": {
+      "skill_match": 0.3132,
+      "experience_relevance": 0.8583,
+      "trajectory_signal": 0.2777,
+      "platform_signal": 0.5025,
+      "availability_signal": 0.5715
+    },
+    "composite_score": 0.5032,
+    "matched_skills": [
+      "Flask",
+      "Django",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Hooli with 8.5 yrs experience. Matched skills: Flask, Django, Go, Rest Api (mined). GitHub 53/100. Skill=0.31, Exp=0.86, Traj=0.28. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6682,
+    "final_score": 0.528
+  },
+  {
+    "candidate_id": "CAND_0051422",
+    "name": "Aditya Naidu",
+    "scores": {
+      "skill_match": 0.4526,
+      "experience_relevance": 0.7932,
+      "trajectory_signal": 0.3869,
+      "platform_signal": 0.1677,
+      "availability_signal": 0.606
+    },
+    "composite_score": 0.5241,
+    "matched_skills": [
+      "Redis",
+      "Go",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Cognizant with 8.9 yrs experience. Matched skills: Redis, Go, FastAPI, Rest Api (mined). no GitHub. Skill=0.45, Exp=0.79, Traj=0.39. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5476,
+    "final_score": 0.5276
+  },
+  {
+    "candidate_id": "CAND_0069261",
+    "name": "Riya Chatterjee",
+    "scores": {
+      "skill_match": 0.2929,
+      "experience_relevance": 0.6475,
+      "trajectory_signal": 0.5654,
+      "platform_signal": 0.8654,
+      "availability_signal": 0.6818
+    },
+    "composite_score": 0.5168,
+    "matched_skills": [
+      "Python",
+      "Docker",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Data Engineer at Dunder Mifflin with 4.1 yrs experience. Matched skills: Python, Docker, Fastapi (mined), Postgresql (mined). GitHub 66/100. Skill=0.29, Exp=0.65, Traj=0.57.",
+    "semantic_score": 0.5884,
+    "final_score": 0.5275
+  },
+  {
+    "candidate_id": "CAND_0038923",
+    "name": "Tanvi Desai",
+    "scores": {
+      "skill_match": 0.3411,
+      "experience_relevance": 0.7924,
+      "trajectory_signal": 0.3127,
+      "platform_signal": 0.589,
+      "availability_signal": 0.643
+    },
+    "composite_score": 0.5121,
+    "matched_skills": [
+      "Django",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Swiggy with 5.4 yrs experience. Matched skills: Django, Go, Rest Api (mined), Rest (mined). GitHub 50/100. Skill=0.34, Exp=0.79, Traj=0.31. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6109,
+    "final_score": 0.5269
+  },
+  {
+    "candidate_id": "CAND_0044886",
+    "name": "Suresh Sethi",
+    "scores": {
+      "skill_match": 0.3436,
+      "experience_relevance": 0.8752,
+      "trajectory_signal": 0.2914,
+      "platform_signal": 0.3585,
+      "availability_signal": 0.6383
+    },
+    "composite_score": 0.5115,
+    "matched_skills": [
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Razorpay with 9.4 yrs experience. Matched skills: FastAPI, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 17/100. Skill=0.34, Exp=0.88, Traj=0.29. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6141,
+    "final_score": 0.5269
+  },
+  {
+    "candidate_id": "CAND_0074348",
+    "name": "Jay Hegde",
+    "scores": {
+      "skill_match": 0.3901,
+      "experience_relevance": 0.7144,
+      "trajectory_signal": 0.3594,
+      "platform_signal": 0.6615,
+      "availability_signal": 0.431
+    },
+    "composite_score": 0.512,
+    "matched_skills": [
+      "Flask",
+      "Go",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Zomato with 6.3 yrs experience. Matched skills: Flask, Go, Django, Rest Api (mined). GitHub 58/100. Skill=0.39, Exp=0.71, Traj=0.36. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6101,
+    "final_score": 0.5267
+  },
+  {
+    "candidate_id": "CAND_0036496",
+    "name": "Ishaan Mishra",
+    "scores": {
+      "skill_match": 0.4226,
+      "experience_relevance": 0.8724,
+      "trajectory_signal": 0.2627,
+      "platform_signal": 0.2417,
+      "availability_signal": 0.3805
+    },
+    "composite_score": 0.5134,
+    "matched_skills": [
+      "FastAPI",
+      "Microservices",
+      "Python",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Mphasis with 9.3 yrs experience. Matched skills: FastAPI, Microservices, Python, Rest Api (mined). no GitHub. Skill=0.42, Exp=0.87, Traj=0.26. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6007,
+    "final_score": 0.5265
+  },
+  {
+    "candidate_id": "CAND_0090707",
+    "name": "Aarohi Mukherjee",
+    "scores": {
+      "skill_match": 0.3881,
+      "experience_relevance": 0.8502,
+      "trajectory_signal": 0.291,
+      "platform_signal": 0.3788,
+      "availability_signal": 0.365
+    },
+    "composite_score": 0.5101,
+    "matched_skills": [
+      "Go",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at CRED with 9.5 yrs experience. Matched skills: Go, FastAPI, Rest Api (mined), Rest (mined). GitHub 9/100. Skill=0.39, Exp=0.85, Traj=0.29. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6195,
+    "final_score": 0.5265
+  },
+  {
+    "candidate_id": "CAND_0007675",
+    "name": "Dhruv Trivedi",
+    "scores": {
+      "skill_match": 0.2648,
+      "experience_relevance": 0.7112,
+      "trajectory_signal": 0.6504,
+      "platform_signal": 0.6916,
+      "availability_signal": 0.575
+    },
+    "composite_score": 0.5148,
+    "matched_skills": [
+      "Go",
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Data Engineer at Initech with 7.1 yrs experience. Matched skills: Go, Python (mined), Fastapi (mined), Postgresql (mined). GitHub 60/100. Skill=0.26, Exp=0.71, Traj=0.65.",
+    "semantic_score": 0.5924,
+    "final_score": 0.5264
+  },
+  {
+    "candidate_id": "CAND_0038055",
+    "name": "Pooja Tiwari",
+    "scores": {
+      "skill_match": 0.3178,
+      "experience_relevance": 0.8277,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.6062,
+      "availability_signal": 0.605
+    },
+    "composite_score": 0.5162,
+    "matched_skills": [
+      "PostgreSQL",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Capgemini with 9.8 yrs experience. Matched skills: PostgreSQL, Django, Rest Api (mined), Rest (mined). GitHub 55/100. Skill=0.32, Exp=0.83, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5835,
+    "final_score": 0.5263
+  },
+  {
+    "candidate_id": "CAND_0067851",
+    "name": "Avni Rao",
+    "scores": {
+      "skill_match": 0.3578,
+      "experience_relevance": 0.6391,
+      "trajectory_signal": 0.8254,
+      "platform_signal": 0.307,
+      "availability_signal": 0.4677
+    },
+    "composite_score": 0.5127,
+    "matched_skills": [
+      "Python",
+      "Django",
+      "Microservices",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Software Engineer at Infosys with 4.7 yrs experience. Matched skills: Python, Django, Microservices, Fastapi (mined). no GitHub. Skill=0.36, Exp=0.64, Traj=0.83.",
+    "semantic_score": 0.6032,
+    "final_score": 0.5263
+  },
+  {
+    "candidate_id": "CAND_0055677",
+    "name": "Saanvi Pillai",
+    "scores": {
+      "skill_match": 0.3463,
+      "experience_relevance": 0.8448,
+      "trajectory_signal": 0.3194,
+      "platform_signal": 0.5852,
+      "availability_signal": 0.4225
+    },
+    "composite_score": 0.5195,
+    "matched_skills": [
+      "REST APIs",
+      "PostgreSQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Wipro with 8.5 yrs experience. Matched skills: REST APIs, PostgreSQL, Rest Api (mined), Rest (mined). GitHub 49/100. Skill=0.35, Exp=0.84, Traj=0.32. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5638,
+    "final_score": 0.5261
+  },
+  {
+    "candidate_id": "CAND_0035554",
+    "name": "Avni Kumar",
+    "scores": {
+      "skill_match": 0.3094,
+      "experience_relevance": 0.8047,
+      "trajectory_signal": 0.1951,
+      "platform_signal": 0.7281,
+      "availability_signal": 0.6855
+    },
+    "composite_score": 0.5015,
+    "matched_skills": [
+      "SQL",
+      "Go",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Mphasis with 8.3 yrs experience. Matched skills: SQL, Go, FastAPI, Rest Api (mined). GitHub 64/100. Skill=0.31, Exp=0.80, Traj=0.20. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6651,
+    "final_score": 0.526
+  },
+  {
+    "candidate_id": "CAND_0014160",
+    "name": "Om Bansal",
+    "scores": {
+      "skill_match": 0.4226,
+      "experience_relevance": 0.7983,
+      "trajectory_signal": 0.2827,
+      "platform_signal": 0.5692,
+      "availability_signal": 0.364
+    },
+    "composite_score": 0.5261,
+    "matched_skills": [
+      "Go",
+      "Django",
+      "Python",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Globex Inc with 8.7 yrs experience. Matched skills: Go, Django, Python, Rest Api (mined). GitHub 41/100. Skill=0.42, Exp=0.80, Traj=0.28. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.525,
+    "final_score": 0.5259
+  },
+  {
+    "candidate_id": "CAND_0024659",
+    "name": "Aisha Shah",
+    "scores": {
+      "skill_match": 0.4014,
+      "experience_relevance": 0.8199,
+      "trajectory_signal": 0.3694,
+      "platform_signal": 0.305,
+      "availability_signal": 0.3795
+    },
+    "composite_score": 0.5114,
+    "matched_skills": [
+      "Django",
+      "SQL",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Razorpay with 6.8 yrs experience. Matched skills: Django, SQL, FastAPI, Rest Api (mined). no GitHub. Skill=0.40, Exp=0.82, Traj=0.37. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6055,
+    "final_score": 0.5255
+  },
+  {
+    "candidate_id": "CAND_0026509",
+    "name": "Reyansh Mittal",
+    "scores": {
+      "skill_match": 0.4675,
+      "experience_relevance": 0.7667,
+      "trajectory_signal": 0.2952,
+      "platform_signal": 0.5125,
+      "availability_signal": 0.3265
+    },
+    "composite_score": 0.5289,
+    "matched_skills": [
+      "REST APIs",
+      "Go",
+      "Microservices",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Pied Piper with 4.8 yrs experience. Matched skills: REST APIs, Go, Microservices, Rest Api (mined). GitHub 52/100. Skill=0.47, Exp=0.77, Traj=0.30. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.506,
+    "final_score": 0.5255
+  },
+  {
+    "candidate_id": "CAND_0031099",
+    "name": "Anika Kapoor",
+    "scores": {
+      "skill_match": 0.3146,
+      "experience_relevance": 0.8043,
+      "trajectory_signal": 0.4227,
+      "platform_signal": 0.6302,
+      "availability_signal": 0.7463
+    },
+    "composite_score": 0.5309,
+    "matched_skills": [
+      "FastAPI",
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": ".NET Developer at Dunder Mifflin with 9.8 yrs experience. Matched skills: FastAPI, SQL, Rest Api (mined), Rest (mined). GitHub 59/100. Skill=0.31, Exp=0.80, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.4942,
+    "final_score": 0.5254
+  },
+  {
+    "candidate_id": "CAND_0098829",
+    "name": "Anika Krishnan",
+    "scores": {
+      "skill_match": 0.2926,
+      "experience_relevance": 0.8537,
+      "trajectory_signal": 0.4577,
+      "platform_signal": 0.545,
+      "availability_signal": 0.651
+    },
+    "composite_score": 0.5289,
+    "matched_skills": [
+      "Django",
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Acme Corp with 9.9 yrs experience. Matched skills: Django, SQL, Rest Api (mined), Rest (mined). GitHub 35/100. Skill=0.29, Exp=0.85, Traj=0.46. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5037,
+    "final_score": 0.5251
+  },
+  {
+    "candidate_id": "CAND_0086079",
+    "name": "Mira Desai",
+    "scores": {
+      "skill_match": 0.3609,
+      "experience_relevance": 0.8485,
+      "trajectory_signal": 0.2827,
+      "platform_signal": 0.3183,
+      "availability_signal": 0.7368
+    },
+    "composite_score": 0.51,
+    "matched_skills": [
+      "REST APIs",
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Capgemini with 8.8 yrs experience. Matched skills: REST APIs, FastAPI, Rest Api (mined), Rest (mined). no GitHub. Skill=0.36, Exp=0.85, Traj=0.28. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6103,
+    "final_score": 0.525
+  },
+  {
+    "candidate_id": "CAND_0025336",
+    "name": "Dev Bhatia",
+    "scores": {
+      "skill_match": 0.4421,
+      "experience_relevance": 0.7613,
+      "trajectory_signal": 0.3152,
+      "platform_signal": 0.289,
+      "availability_signal": 0.8373
+    },
+    "composite_score": 0.5233,
+    "matched_skills": [
+      "Go",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Mphasis with 5.5 yrs experience. Matched skills: Go, Django, Rest Api (mined), Rest (mined). no GitHub. Skill=0.44, Exp=0.76, Traj=0.32. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.534,
+    "final_score": 0.5249
+  },
+  {
+    "candidate_id": "CAND_0041352",
+    "name": "Arjun Vora",
+    "scores": {
+      "skill_match": 0.2422,
+      "experience_relevance": 0.6598,
+      "trajectory_signal": 0.8504,
+      "platform_signal": 0.6956,
+      "availability_signal": 0.4035
+    },
+    "composite_score": 0.5121,
+    "matched_skills": [
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)",
+      "Redis (mined)"
+    ],
+    "flags": [
+      "No explicit must-have skills matched"
+    ],
+    "reasoning": "Senior Data Engineer at Nykaa with 5.6 yrs experience. Matched skills: Python (mined), Fastapi (mined), Postgresql (mined), Postgres (mined). GitHub 59/100. Skill=0.24, Exp=0.66, Traj=0.85. Note: No explicit must-have skills matched",
+    "semantic_score": 0.5977,
+    "final_score": 0.5249
+  },
+  {
+    "candidate_id": "CAND_0050232",
+    "name": "Yash Krishnan",
+    "scores": {
+      "skill_match": 0.3726,
+      "experience_relevance": 0.8266,
+      "trajectory_signal": 0.3969,
+      "platform_signal": 0.2617,
+      "availability_signal": 0.359
+    },
+    "composite_score": 0.5007,
+    "matched_skills": [
+      "Redis",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at HCL with 9.4 yrs experience. Matched skills: Redis, REST APIs, Rest Api (mined), Rest (mined). GitHub 5/100. Skill=0.37, Exp=0.83, Traj=0.40. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6621,
+    "final_score": 0.5249
+  },
+  {
+    "candidate_id": "CAND_0045606",
+    "name": "Naina Hegde",
+    "scores": {
+      "skill_match": 0.4142,
+      "experience_relevance": 0.7584,
+      "trajectory_signal": 0.3264,
+      "platform_signal": 0.5829,
+      "availability_signal": 0.361
+    },
+    "composite_score": 0.5185,
+    "matched_skills": [
+      "Redis",
+      "Go",
+      "Microservices",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Swiggy with 7.5 yrs experience. Matched skills: Redis, Go, Microservices, Rest Api (mined). GitHub 56/100. Skill=0.41, Exp=0.76, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5593,
+    "final_score": 0.5246
+  },
+  {
+    "candidate_id": "CAND_0023592",
+    "name": "Anjali Chowdary",
+    "scores": {
+      "skill_match": 0.3395,
+      "experience_relevance": 0.8892,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.4303,
+      "availability_signal": 0.4217
+    },
+    "composite_score": 0.5166,
+    "matched_skills": [
+      "FastAPI",
+      "Microservices",
+      "Redis",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Zomato with 9.4 yrs experience. Matched skills: FastAPI, Microservices, Redis, Rest Api (mined). GitHub 30/100. Skill=0.34, Exp=0.89, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5673,
+    "final_score": 0.5242
+  },
+  {
+    "candidate_id": "CAND_0026648",
+    "name": "Arnav Agarwal",
+    "scores": {
+      "skill_match": 0.3405,
+      "experience_relevance": 0.8165,
+      "trajectory_signal": 0.3302,
+      "platform_signal": 0.5149,
+      "availability_signal": 0.5935
+    },
+    "composite_score": 0.5118,
+    "matched_skills": [
+      "Django",
+      "Microservices",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Hooli with 6.0 yrs experience. Matched skills: Django, Microservices, Rest Api (mined), Rest (mined). GitHub 37/100. Skill=0.34, Exp=0.82, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5908,
+    "final_score": 0.5237
+  },
+  {
+    "candidate_id": "CAND_0082713",
+    "name": "Deepak Hegde",
+    "scores": {
+      "skill_match": 0.3335,
+      "experience_relevance": 0.7788,
+      "trajectory_signal": 0.431,
+      "platform_signal": 0.476,
+      "availability_signal": 0.6492
+    },
+    "composite_score": 0.5118,
+    "matched_skills": [
+      "Microservices",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Globex Inc with 7.8 yrs experience. Matched skills: Microservices, REST APIs, Rest Api (mined), Rest (mined). GitHub 53/100. Skill=0.33, Exp=0.78, Traj=0.43. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5908,
+    "final_score": 0.5237
+  },
+  {
+    "candidate_id": "CAND_0066684",
+    "name": "Ayaan Tiwari",
+    "scores": {
+      "skill_match": 0.3422,
+      "experience_relevance": 0.8806,
+      "trajectory_signal": 0.416,
+      "platform_signal": 0.3945,
+      "availability_signal": 0.416
+    },
+    "composite_score": 0.5237,
+    "matched_skills": [
+      "Docker",
+      "FastAPI",
+      "PostgreSQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Zomato with 9.2 yrs experience. Matched skills: Docker, FastAPI, PostgreSQL, Rest Api (mined). GitHub 28/100. Skill=0.34, Exp=0.88, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5227,
+    "final_score": 0.5236
+  },
+  {
+    "candidate_id": "CAND_0050254",
+    "name": "Advaith Goyal",
+    "scores": {
+      "skill_match": 0.3231,
+      "experience_relevance": 0.8385,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.3705,
+      "availability_signal": 0.8008
+    },
+    "composite_score": 0.5078,
+    "matched_skills": [
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected",
+      "No explicit must-have skills matched"
+    ],
+    "reasoning": "Software Engineer at Hooli with 6.6 yrs experience. Matched skills: Rest Api (mined), Rest (mined), Postgresql (mined), Postgres (mined). GitHub 27/100. Skill=0.32, Exp=0.84, Traj=0.33. Note: All lateral \u2014 no title progression detected; No explicit must-have skills matched",
+    "semantic_score": 0.6122,
+    "final_score": 0.5235
+  },
+  {
+    "candidate_id": "CAND_0032579",
+    "name": "Nisha Saxena",
+    "scores": {
+      "skill_match": 0.3342,
+      "experience_relevance": 0.8224,
+      "trajectory_signal": 0.3027,
+      "platform_signal": 0.5427,
+      "availability_signal": 0.5003
+    },
+    "composite_score": 0.5051,
+    "matched_skills": [
+      "Flask",
+      "Go",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Dunder Mifflin with 7.6 yrs experience. Matched skills: Flask, Go, Django, Rest Api (mined). GitHub 58/100. Skill=0.33, Exp=0.82, Traj=0.30. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.627,
+    "final_score": 0.5234
+  },
+  {
+    "candidate_id": "CAND_0058927",
+    "name": "Reyansh Dutta",
+    "scores": {
+      "skill_match": 0.3139,
+      "experience_relevance": 0.8074,
+      "trajectory_signal": 0.3914,
+      "platform_signal": 0.5337,
+      "availability_signal": 0.54
+    },
+    "composite_score": 0.5069,
+    "matched_skills": [
+      "Flask",
+      "Docker",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at CRED with 7.7 yrs experience. Matched skills: Flask, Docker, Rest Api (mined), Rest (mined). GitHub 40/100. Skill=0.31, Exp=0.81, Traj=0.39. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6148,
+    "final_score": 0.5231
+  },
+  {
+    "candidate_id": "CAND_0061574",
+    "name": "Nikhil Iyer",
+    "scores": {
+      "skill_match": 0.3573,
+      "experience_relevance": 0.7838,
+      "trajectory_signal": 0.416,
+      "platform_signal": 0.4648,
+      "availability_signal": 0.396
+    },
+    "composite_score": 0.5067,
+    "matched_skills": [
+      "Python",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Docker (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Mphasis with 6.3 yrs experience. Matched skills: Python, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 34/100. Skill=0.36, Exp=0.78, Traj=0.42. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.616,
+    "final_score": 0.5231
+  },
+  {
+    "candidate_id": "CAND_0083167",
+    "name": "Ved Verma",
+    "scores": {
+      "skill_match": 0.2922,
+      "experience_relevance": 0.8385,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.7183,
+      "availability_signal": 0.551
+    },
+    "composite_score": 0.5177,
+    "matched_skills": [
+      "SQL",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at Globex Inc with 6.6 yrs experience. Matched skills: SQL, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 64/100. Skill=0.29, Exp=0.84, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5535,
+    "final_score": 0.5231
+  },
+  {
+    "candidate_id": "CAND_0065577",
+    "name": "Divya Pillai",
+    "scores": {
+      "skill_match": 0.2731,
+      "experience_relevance": 0.6581,
+      "trajectory_signal": 0.8654,
+      "platform_signal": 0.375,
+      "availability_signal": 0.5972
+    },
+    "composite_score": 0.5038,
+    "matched_skills": [
+      "REST APIs",
+      "Redis",
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Senior Software Engineer at Infosys with 6.0 yrs experience. Matched skills: REST APIs, Redis, Python (mined), Fastapi (mined). GitHub 8/100. Skill=0.27, Exp=0.66, Traj=0.87.",
+    "semantic_score": 0.6309,
+    "final_score": 0.5229
+  },
+  {
+    "candidate_id": "CAND_0099982",
+    "name": "Atharv Mittal",
+    "scores": {
+      "skill_match": 0.3174,
+      "experience_relevance": 0.8801,
+      "trajectory_signal": 0.3277,
+      "platform_signal": 0.4181,
+      "availability_signal": 0.6085
+    },
+    "composite_score": 0.5124,
+    "matched_skills": [
+      "FastAPI",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at CRED with 8.9 yrs experience. Matched skills: FastAPI, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 28/100. Skill=0.32, Exp=0.88, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5827,
+    "final_score": 0.5229
+  },
+  {
+    "candidate_id": "CAND_0061763",
+    "name": "Aarav Patel",
+    "scores": {
+      "skill_match": 0.403,
+      "experience_relevance": 0.8346,
+      "trajectory_signal": 0.3077,
+      "platform_signal": 0.2717,
+      "availability_signal": 0.6465
+    },
+    "composite_score": 0.5172,
+    "matched_skills": [
+      "Django",
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Java Developer at TCS with 7.8 yrs experience. Matched skills: Django, Go, Rest Api (mined), Rest (mined). no GitHub. Skill=0.40, Exp=0.83, Traj=0.31. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5546,
+    "final_score": 0.5228
+  },
+  {
+    "candidate_id": "CAND_0025563",
+    "name": "Avni Chopra",
+    "scores": {
+      "skill_match": 0.3134,
+      "experience_relevance": 0.8155,
+      "trajectory_signal": 0.4577,
+      "platform_signal": 0.5075,
+      "availability_signal": 0.4978
+    },
+    "composite_score": 0.5143,
+    "matched_skills": [
+      "Docker",
+      "SQL",
+      "Microservices",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Acme Corp with 9.2 yrs experience. Matched skills: Docker, SQL, Microservices, Rest Api (mined). GitHub 52/100. Skill=0.31, Exp=0.82, Traj=0.46. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5701,
+    "final_score": 0.5227
+  },
+  {
+    "candidate_id": "CAND_0023480",
+    "name": "Meera Shah",
+    "scores": {
+      "skill_match": 0.3482,
+      "experience_relevance": 0.8564,
+      "trajectory_signal": 0.2814,
+      "platform_signal": 0.4467,
+      "availability_signal": 0.413
+    },
+    "composite_score": 0.5037,
+    "matched_skills": [
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Pied Piper with 8.7 yrs experience. Matched skills: Go, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 25/100. Skill=0.35, Exp=0.86, Traj=0.28. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6279,
+    "final_score": 0.5223
+  },
+  {
+    "candidate_id": "CAND_0008748",
+    "name": "Myra Subramanian",
+    "scores": {
+      "skill_match": 0.3469,
+      "experience_relevance": 0.8467,
+      "trajectory_signal": 0.301,
+      "platform_signal": 0.4165,
+      "availability_signal": 0.6172
+    },
+    "composite_score": 0.5104,
+    "matched_skills": [
+      "Django",
+      "Microservices",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Swiggy with 7.5 yrs experience. Matched skills: Django, Microservices, Rest Api (mined), Rest (mined). GitHub 28/100. Skill=0.35, Exp=0.85, Traj=0.30. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5882,
+    "final_score": 0.5221
+  },
+  {
+    "candidate_id": "CAND_0024078",
+    "name": "Saanvi Desai",
+    "scores": {
+      "skill_match": 0.3556,
+      "experience_relevance": 0.6823,
+      "trajectory_signal": 0.4977,
+      "platform_signal": 0.6554,
+      "availability_signal": 0.5975
+    },
+    "composite_score": 0.517,
+    "matched_skills": [
+      "FastAPI",
+      "Docker",
+      "Go",
+      "Flask",
+      "Postgres (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [],
+    "reasoning": "Cloud Engineer at TCS with 2.9 yrs experience. Matched skills: FastAPI, Docker, Go, Flask. GitHub 65/100. Skill=0.36, Exp=0.68, Traj=0.50.",
+    "semantic_score": 0.551,
+    "final_score": 0.5221
+  },
+  {
+    "candidate_id": "CAND_0046625",
+    "name": "Siya Sharma",
+    "scores": {
+      "skill_match": 0.2025,
+      "experience_relevance": 0.7379,
+      "trajectory_signal": 0.8654,
+      "platform_signal": 0.5547,
+      "availability_signal": 0.4342
+    },
+    "composite_score": 0.5094,
+    "matched_skills": [
+      "Python (mined)",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Api Design (mined)",
+      "Redis (mined)"
+    ],
+    "flags": [
+      "No explicit must-have skills matched"
+    ],
+    "reasoning": "Senior Software Engineer at Freshworks with 7.3 yrs experience. Matched skills: Python (mined), Fastapi (mined), Postgresql (mined), Postgres (mined). GitHub 64/100. Skill=0.20, Exp=0.74, Traj=0.87. Note: No explicit must-have skills matched",
+    "semantic_score": 0.5932,
+    "final_score": 0.522
+  },
+  {
+    "candidate_id": "CAND_0053993",
+    "name": "Krishna Verma",
+    "scores": {
+      "skill_match": 0.3849,
+      "experience_relevance": 0.7998,
+      "trajectory_signal": 0.3327,
+      "platform_signal": 0.3774,
+      "availability_signal": 0.479
+    },
+    "composite_score": 0.5055,
+    "matched_skills": [
+      "Python",
+      "Microservices",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Full Stack Developer at Dunder Mifflin with 6.5 yrs experience. Matched skills: Python, Microservices, REST APIs, Rest Api (mined). no GitHub. Skill=0.38, Exp=0.80, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.614,
+    "final_score": 0.5218
+  },
+  {
+    "candidate_id": "CAND_0018275",
+    "name": "Meera Sharma",
+    "scores": {
+      "skill_match": 0.2991,
+      "experience_relevance": 0.8237,
+      "trajectory_signal": 0.406,
+      "platform_signal": 0.5748,
+      "availability_signal": 0.405
+    },
+    "composite_score": 0.5054,
+    "matched_skills": [
+      "FastAPI",
+      "Flask",
+      "Django",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Cloud Engineer at TCS with 8.7 yrs experience. Matched skills: FastAPI, Flask, Django, Rest Api (mined). GitHub 52/100. Skill=0.30, Exp=0.82, Traj=0.41. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6095,
+    "final_score": 0.521
+  },
+  {
+    "candidate_id": "CAND_0084636",
+    "name": "Ritu Malhotra",
+    "scores": {
+      "skill_match": 0.3287,
+      "experience_relevance": 0.7807,
+      "trajectory_signal": 0.341,
+      "platform_signal": 0.5075,
+      "availability_signal": 0.6802
+    },
+    "composite_score": 0.5016,
+    "matched_skills": [
+      "Microservices",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)",
+      "Docker (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Software Engineer at Tech Mahindra with 7.5 yrs experience. Matched skills: Microservices, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 32/100. Skill=0.33, Exp=0.78, Traj=0.34. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.6288,
+    "final_score": 0.5207
+  },
+  {
+    "candidate_id": "CAND_0011967",
+    "name": "Deepak Shetty",
+    "scores": {
+      "skill_match": 0.3758,
+      "experience_relevance": 0.6858,
+      "trajectory_signal": 0.4577,
+      "platform_signal": 0.5744,
+      "availability_signal": 0.613
+    },
+    "composite_score": 0.5128,
+    "matched_skills": [
+      "Flask",
+      "Python",
+      "REST APIs",
+      "Fastapi (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Data Engineer at Acme Corp with 6.9 yrs experience. Matched skills: Flask, Python, REST APIs, Fastapi (mined). GitHub 38/100. Skill=0.38, Exp=0.69, Traj=0.46. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5647,
+    "final_score": 0.5206
+  },
+  {
+    "candidate_id": "CAND_0097444",
+    "name": "Dhruv Mehta",
+    "scores": {
+      "skill_match": 0.4005,
+      "experience_relevance": 0.7852,
+      "trajectory_signal": 0.3698,
+      "platform_signal": 0.4375,
+      "availability_signal": 0.3035
+    },
+    "composite_score": 0.5102,
+    "matched_skills": [
+      "Flask",
+      "SQL",
+      "REST APIs",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Distributed Systems (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Java Developer at Zomato with 9.0 yrs experience. Matched skills: Flask, SQL, REST APIs, Rest Api (mined). GitHub 24/100. Skill=0.40, Exp=0.79, Traj=0.37. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.5796,
+    "final_score": 0.5206
+  },
+  {
+    "candidate_id": "CAND_0052522",
+    "name": "Amit Singh",
+    "scores": {
+      "skill_match": 0.3358,
+      "experience_relevance": 0.8511,
+      "trajectory_signal": 0.3277,
+      "platform_signal": 0.525,
+      "availability_signal": 0.378
+    },
+    "composite_score": 0.5102,
+    "matched_skills": [
+      "Go",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Distributed Systems (mined)",
+      "Microservices (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "DevOps Engineer at Swiggy with 8.8 yrs experience. Matched skills: Go, Rest Api (mined), Rest (mined), Postgresql (mined). GitHub 50/100. Skill=0.34, Exp=0.85, Traj=0.33. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.578,
+    "final_score": 0.5204
+  },
+  {
+    "candidate_id": "CAND_0074552",
+    "name": "Rahul Sen",
+    "scores": {
+      "skill_match": 0.3393,
+      "experience_relevance": 0.7989,
+      "trajectory_signal": 0.2877,
+      "platform_signal": 0.6585,
+      "availability_signal": 0.578
+    },
+    "composite_score": 0.5133,
+    "matched_skills": [
+      "Flask",
+      "Redis",
+      "Rest Api (mined)",
+      "Rest (mined)",
+      "Postgresql (mined)",
+      "Postgres (mined)",
+      "Sql (mined)",
+      "Backend (mined)"
+    ],
+    "flags": [
+      "All lateral \u2014 no title progression detected"
+    ],
+    "reasoning": "Java Developer at Accenture with 8.9 yrs experience. Matched skills: Flask, Redis, Rest Api (mined), Rest (mined). GitHub 56/100. Skill=0.34, Exp=0.80, Traj=0.29. Note: All lateral \u2014 no title progression detected",
+    "semantic_score": 0.56,
+    "final_score": 0.5203
+  }
+]
