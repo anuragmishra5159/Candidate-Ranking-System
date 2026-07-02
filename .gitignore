@@ -1,0 +1,48 @@
+# =============================================================================
+# india_runs — Candidate Ranking System
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Large data files (mount as volume or download separately)
+data/candidates.jsonl
+data/*.docx
+
+# Runtime output
+output/
+submission.csv
+
+# Test / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+.mypy_cache/
+
+# Sentence-transformers model cache
+.cache/

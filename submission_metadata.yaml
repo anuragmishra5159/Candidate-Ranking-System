@@ -1,0 +1,86 @@
+# Redrob Hackathon — Submission Metadata
+
+team_name: "The Catalyst"
+
+primary_contact:
+  name: "Anurag Mishra"
+  email: "anuragmishra8835@gmail.com"
+  phone: "+91 9829296192"
+
+team_members:
+  - name: "Manan Chawla Ananaya Sharma Anurag Mishra"
+    role: "ML / Backend Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/anuragmishra5159/Candidate-Ranking-System"
+
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/india-runs-ranker"
+
+reproduce_command: "python rank.py --candidates ./data/candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini (Google)"
+  - "Claude (Antigravity / Google DeepMind)"
+
+ai_usage_summary: |
+  Used Gemini API (gemini-1.5-flash) for optional LLM-enhanced JD parsing.
+  Used Claude (via Antigravity IDE) for architecture discussion and code review.
+  All scoring logic, weights, and candidate-to-text mappings were designed and
+  verified by the team. No candidate data was fed to any external LLM during ranking.
+  The pipeline runs fully offline (static JD parse) if GEMINI_API_KEY is not set.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Hybrid rule-based + semantic ranking pipeline. Three stages:
+
+  1. JD Decomposition: Structured parse of the job description extracts
+     must-have skills, nice-to-haves, minimum years, and implicit signals
+     (ownership trajectory, community engagement). Uses a static parse for
+     fully offline operation; optionally LLM-enhanced if API key present.
+
+  2. Multi-Signal Scoring (100K candidates, no LLM): Each candidate is scored
+     across 5 sub-dimensions derived entirely from the Redrob schema fields:
+     skill_match (0.40), experience_relevance (0.30), trajectory_signal (0.15),
+     platform_signal (0.10), availability_signal (0.05). Skill scoring uses
+     proficiency level and duration_months to weight depth vs. keyword listing.
+     Trajectory scoring detects seniority progression vs. lateral moves and
+     penalizes high job-hopping.
+
+  3. Semantic Re-Rank (top-500 only): sentence-transformers/all-MiniLM-L6-v2
+     encodes rich candidate text blobs (career history descriptions, not just
+     skills lists) and re-ranks the shortlist by cosine similarity to the JD
+     search query. Final score = composite*0.85 + semantic*0.15.
+
+  Runtime: ~2 minutes for 100K candidates on CPU.
+  No external API calls during ranking.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

@@ -1,0 +1,23 @@
+Job Title: Senior Backend Engineer (Python)
+
+About the role:
+We're looking for a Senior Backend Engineer to join our platform team. You'll own the design and
+scaling of our core services that handle millions of requests per day.
+
+Must-have:
+- 4+ years of backend engineering experience
+- Strong Python skills (Django or FastAPI)
+- Experience designing and scaling REST APIs
+- Solid understanding of relational databases (Postgres/MySQL) and query optimization
+- Experience with distributed systems / microservices
+
+Nice-to-have:
+- Experience with Kafka or other message queues
+- Exposure to AWS or GCP
+- Prior experience mentoring junior engineers
+- Open source contributions or active GitHub presence
+
+We value engineers who show a track record of ownership — people who've grown in scope over their
+career, not just changed job titles. We also care about how active and engaged someone is in the
+broader engineering community (GitHub, blogs, conference talks, Stack Overflow, etc.) as a signal of
+genuine passion versus resume padding.
